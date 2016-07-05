@@ -1,4 +1,4 @@
-YCSB is a framework for benchmarking systems. By itself, it is not particularly useful; only when you add code to interface with a data serving system is it useful. The current YCSB release (0.9.0) contains code to interface with various DB bindings, here are some examples:
+YCSB is a framework for benchmarking systems. By itself, it is not particularly useful; only when you add code to interface with a data serving system is it useful. The current YCSB release (0.10.0) contains code to interface with various DB bindings, here are some examples:
 
 - [Accumulo](https://accumulo.apache.org/)
 - [Cassandra](http://cassandra.apache.org/)
@@ -14,7 +14,7 @@ YCSB is a framework for benchmarking systems. By itself, it is not particularly 
 - [Redis](http://redis.io/)
 - [Tarantool](http://tarantool.org/)
 
-Refer to [here] (https://gist.github.com/stfeng/3b46e4550c046715765d13356c686f58#tested-databases) for a complete list of DBs supported as of version 0.9.0.
+Refer to [the release notes of the latest version] (https://github.com/brianfrankcooper/YCSB/releases/latest) for a complete list of DBs supported.
 
 It is straightforward to interface with other database systems - see [[Adding a Database]].
 
@@ -24,9 +24,9 @@ If you'll be running on Windows, please start by referencing [our prerequisites 
 
 Download the latest version:
 
-    curl -O --location https://github.com/brianfrankcooper/YCSB/releases/download/0.9.0/ycsb-0.9.0.tar.gz
-    tar xfvz ycsb-0.9.0.tar.gz
-    cd ycsb-0.9.0
+    curl -O --location https://github.com/brianfrankcooper/YCSB/releases/download/0.10.0/ycsb-0.10.0.tar.gz
+    tar xfvz ycsb-0.10.0.tar.gz
+    cd ycsb-0.10.0
 
 Or clone the git repository and build:
 
