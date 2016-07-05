@@ -1,4 +1,4 @@
-YCSB is a framework for benchmarking systems. By itself, it is not particularly useful; only when you add code to interface with a data serving system is it useful. The current YCSB release (0.10.0) contains code to interface with various DB bindings, here are some examples:
+YCSB is a framework for benchmarking systems. By itself, it is not particularly useful; only when you add code to interface with a data serving system is it useful. Each YCSB release contains code to interface with various DB bindings, here are some examples:
 
 - [Accumulo](https://accumulo.apache.org/)
 - [Cassandra](http://cassandra.apache.org/)
