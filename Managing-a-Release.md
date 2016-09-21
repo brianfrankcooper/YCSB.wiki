@@ -391,9 +391,9 @@ Things to leave out:
 
 * Changes that are only internal to the project, e.g. build tooling that doesn't impact the final binary artifacts
 
-For examples of this kind of writing, check out some of our prior releases:
+The easiest way to write up the release note is to start with the one for the prior version:
 
-* [Version 0.2.0](https://github.com/brianfrankcooper/YCSB/releases/tag/0.2.0)
+* [Latest release note](https://github.com/brianfrankcooper/YCSB/releases/)
 
 Release notes are ultimately posted in Markdown. To create a draft, you can use [GitHub Gists](https://gist.github.com/) or any other pastebin. It's best if you can mark them "private" or "secret"—essentially anything that makes the draft only visible to those with the link. This should help cut down on searchers accidentally ending up at the draft prior to the final release.
 
@@ -407,7 +407,7 @@ Once you have consensus that the release is ready and an appropriate set of rele
 
 Our staging branch should still be set to the version for a potential new release candidate. Once you've decided candidates are no longer needed, you'll need to update to a finalized version.
 
-Our goal is to go from e.g. 0.3.0-RC4-SNAPSHOT to 0.3.0.
+In the example below, RC3 is the latest release candidate, while the staging directory is set up for the RC4 snapshot.  Our goal here is to go from 0.3.0-RC4-SNAPSHOT to 0.3.0.
 
 ```bash
   #!/bin/bash
@@ -497,10 +497,34 @@ $ mvn clean package
 Gather up all of the convenience artifacts that you'll eventually publish. This should include any datastore binding specific artifacts that were tested in the release thread. In the following examples, we're presuming Accumulo, Cassandra, HBase, MongoDB, and Tarantool were tested (this was the set tested in 0.2.0). Note that not all of the bindings tested will have artifacts.
 
 ```bash
-$ cp distribution/target/*.tar.gz /some/path/to/a/ycsb-0.3.0-release-dist/
-$ find . -name '*.tar.gz' -and \( -path '*/accumulo/target/*' -or -path '*/cassandra/target/*' -or \
-         -path '*/hbase/target/*' -or -path '*/mongodb/target/*' -or -path '*/tarantool/target/*' \) \
-         -exec cp {} /some/path/to/a/ycsb-0.3.0-release-dist/ \;
+$ TARBALLS="
+  distribution
+  accumulo
+  aerospike
+  arangodb
+  asynchbase
+  couchbase2
+  dynamodb
+  elasticsearch
+  geode
+  googlebigtable
+  googledatastore
+  hbase098
+  hbase10
+  jdbc
+  kudu
+  memcached
+  mongodb
+  rados
+  riak
+  s3
+  solr
+  tarantool
+"
+$ for i in $TARBALLS; do \
+      cp $i/target/*.tar.gz /some/path/to/a/ycsb-0.3.0-release-dist/ \
+  done
+
 $ ls -lh /some/path/to/a/ycsb-0.3.0-release-dist
 total 366672
 -rw-r--r--  1 busbey  staff   144M Aug  6 01:37 ycsb-0.3.0.tar.gz
@@ -513,7 +537,7 @@ Finally, you will need to generate a file with digest hashes for each of these a
 
 ```bash
 $ cd /some/path/to/a/ycsb-0.3.0-release-dist
-$ for tarball in `ls -1 *.tar.gz`; do gpg --print-mds "${tarball}" > "${tarball}.mds"; done
+$ for tarball in *.tar.gz; do gpg --print-mds "${tarball}" > "${tarball}.mds"; done
 $ ls -lh
 total 366704
 -rw-r--r--  1 busbey  staff   144M Aug  6 01:37 ycsb-0.3.0.tar.gz
@@ -652,3 +676,4 @@ Below are prior release issues, so you can get a better idea of timing and the k
 * Version 0.8.0 - RM Chrisjan Matser - [#678](https://github.com/brianfrankcooper/YCSB/issues/678)
 * Version 0.9.0 - RM Stanley Feng - [#740](https://github.com/brianfrankcooper/YCSB/issues/740)
 * Version 0.10.0 - RM Sean Busbey - [#772](https://github.com/brianfrankcooper/YCSB/issues/772)
+* Version 0.10.0 - RM Govind Kamat - [#827](https://github.com/brianfrankcooper/YCSB/issues/827)
