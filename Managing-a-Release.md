@@ -521,6 +521,7 @@ $ TARBALLS="
   solr
   tarantool
 "
+
 $ for i in $TARBALLS; do \
       cp $i/target/*.tar.gz /some/path/to/a/ycsb-0.3.0-release-dist/ \
   done
@@ -676,4 +677,4 @@ Below are prior release issues, so you can get a better idea of timing and the k
 * Version 0.8.0 - RM Chrisjan Matser - [#678](https://github.com/brianfrankcooper/YCSB/issues/678)
 * Version 0.9.0 - RM Stanley Feng - [#740](https://github.com/brianfrankcooper/YCSB/issues/740)
 * Version 0.10.0 - RM Sean Busbey - [#772](https://github.com/brianfrankcooper/YCSB/issues/772)
-* Version 0.10.0 - RM Govind Kamat - [#827](https://github.com/brianfrankcooper/YCSB/issues/827)
+* Version 0.11.0 - RM Govind Kamat - [#827](https://github.com/brianfrankcooper/YCSB/issues/827)
