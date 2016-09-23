@@ -494,9 +494,16 @@ $ mvn clean package
 [INFO] ------------------------------------------------------------------------
 ```
 
-Gather up all of the convenience artifacts that you'll eventually publish. This should include any datastore binding specific artifacts that were tested in the release thread. In the following examples, we're presuming Accumulo, Cassandra, HBase, MongoDB, and Tarantool were tested (this was the set tested in 0.2.0). Note that not all of the bindings tested will have artifacts.
+Gather up all of the convenience artifacts that you'll eventually
+publish. This should include those for all tested datastore bindings
+applicable to this release.  This will include the ones tested in the
+current release thread as well as those tested earlier that you
+believe are still valid for this release.  Note that not all of the
+bindings tested may have artifacts.
 
 ```bash
+# The "distribution" tarball is for the core YCSB module.  The others 
+# comprise the set of tested bindings applicable for version 0.1l.0.
 $ TARBALLS="
   distribution
   accumulo
@@ -523,21 +530,22 @@ $ TARBALLS="
 "
 
 $ for i in $TARBALLS; do \
-      cp $i/target/*.tar.gz /some/path/to/a/ycsb-0.3.0-release-dist/ \
+      cp $i/target/*.tar.gz /some/path/to/a/ycsb-release-dist/ \
   done
 
-$ ls -lh /some/path/to/a/ycsb-0.3.0-release-dist
+$ ls -lh /some/path/to/a/ycsb-release-dist
 total 366672
 -rw-r--r--  1 busbey  staff   144M Aug  6 01:37 ycsb-0.3.0.tar.gz
 -rw-r--r--  1 busbey  staff    29M Aug  6 01:34 ycsb-hbase-binding-0.3.0.tar.gz
 -rw-r--r--  1 busbey  staff   4.2M Aug  6 01:34 ycsb-mongodb-binding-0.3.0.tar.gz
 -rw-r--r--  1 busbey  staff   2.0M Aug  6 01:34 ycsb-tarantool-binding-0.3.0.tar.gz
+[...]
 ```
 
 Finally, you will need to generate a file with digest hashes for each of these artifacts.
 
 ```bash
-$ cd /some/path/to/a/ycsb-0.3.0-release-dist
+$ cd /some/path/to/a/ycsb-release-dist
 $ for tarball in *.tar.gz; do gpg --print-mds "${tarball}" > "${tarball}.mds"; done
 $ ls -lh
 total 366704
@@ -549,6 +557,7 @@ total 366704
 -rw-r--r--  1 busbey  staff   1.3K Aug  6 01:49 ycsb-mongodb-binding-0.3.0.tar.gz.mds
 -rw-r--r--  1 busbey  staff   2.0M Aug  6 01:34 ycsb-tarantool-binding-0.3.0.tar.gz
 -rw-r--r--  1 busbey  staff   1.5K Aug  6 01:49 ycsb-tarantool-binding-0.3.0.tar.gz.mds
+[...]
 ```
 
 Each of the files ending in `.mds` should contain a variety of message digests.
@@ -642,6 +651,7 @@ Here's a list of communities we have previously announced our releases in (typic
 * [Apache HBase User Group](https://mail-archives.apache.org/mod_mbox/hbase-user/)
 * [Apache Kudu (incubating) User Group](https://mail-archives.apache.org/mod_mbox/kudu-user/)
 * [Apache Solr User Group](https://mail-archives.apache.org/mod_mbox/lucene-solr-user/)
+* [ArangoDB User Group](https://groups.google.com/forum/#!forum/arangodb)
 * [Couchbase Forum](https://forums.couchbase.com/c/other-product)
 * [Elasticsearch Forum](https://discuss.elastic.co/c/ecosystem)
 * [Google Cloud Datastore](https://groups.google.com/forum/#!forum/gcd-discuss)
@@ -662,6 +672,7 @@ Once the release is out, there are a few final steps to take care of.
 * Update the [top-level wiki page](https://github.com/brianfrankcooper/YCSB/wiki) to reference downloading the new version
 * Update [getting started](https://github.com/brianfrankcooper/YCSB/wiki/Getting-Started) to reference downloading the new version
 * Add your release issue to the [examples for future release managers](#Examples)
+* If any new bindings were added, update the [list of message boards](#Announce Release)
 
 # Examples
 
