@@ -2,9 +2,9 @@
 
 h2. News
 
-YCSB 0.11.0 ("release note":https://github.com/brianfrankcooper/YCSB/releases/tag/0.11.0) is now available for download. Give it a try!
+YCSB 0.12.0 ("release note":https://github.com/brianfrankcooper/YCSB/releases/tag/0.12.0) is now available for download. Give it a try!
 
-"https://github.com/brianfrankcooper/YCSB/releases/download/0.11.0/ycsb-0.11.0.tar.gz":https://github.com/brianfrankcooper/YCSB/releases/download/0.11.0/ycsb-0.11.0.tar.gz
+"https://github.com/brianfrankcooper/YCSB/releases/download/0.12.0/ycsb-0.12.0.tar.gz":https://github.com/brianfrankcooper/YCSB/releases/download/0.12.0/ycsb-0.12.0.tar.gz
 
 h2. Links
 
