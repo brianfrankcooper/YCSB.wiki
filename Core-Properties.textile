@@ -28,6 +28,8 @@
 <LI><b>maxexecutiontime</b>: maximum execution time in seconds. The benchmark runs until either the operation count has exhausted or the maximum specified time has elapsed, whichever is earlier.
 <LI><b>table</b>: the name of the table (default: usertable)
 <LI><b>recordcount</b>: number of records to load into the database initially (default: 0)</LI>
+<LI><b>core_workload_insertion_retry_limit</b>: number of attempts for any failed insert operation (default: 0)</LI>
+<LI><b>core_workload_insertion_retry_interval</b>: interval between retries, in seconds (default: 3)</LI>
 </UL>
 
 <H2>Measurement properties</H2>
