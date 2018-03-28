@@ -690,4 +690,5 @@ Below are prior release issues, so you can get a better idea of timing and the k
 * Version 0.10.0 - RM Sean Busbey - [#772](https://github.com/brianfrankcooper/YCSB/issues/772)
 * Version 0.11.0 - RM Govind Kamat - [#827](https://github.com/brianfrankcooper/YCSB/issues/827)
 * Version 0.12.0 - RM Kevin Risden - [#827](https://github.com/brianfrankcooper/YCSB/issues/873)
+* Version 0.13.0 (non-production) - RM Chris Larsen, then Sean Busbey - [#981](https://github.com/brianfrankcooper/YCSB/issues/981)
 
