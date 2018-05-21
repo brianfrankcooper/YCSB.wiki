@@ -35,7 +35,7 @@ Before starting the release process, you should have a set of goals for the rele
 
 * the generated binary artifacts should run on both Linux and Windows ([presuming a valid environment](https://github.com/brianfrankcooper/YCSB/wiki/Prerequisites-for-Windows))
 * at least three of the datastore bindings should be verified as working
-* someone needs to run ```mvn apache-rat:check``` to verify licensing
+* someone needs to run ```mvn org.apache.rat:apache-rat-plugin:check``` to verify licensing
 
 Additionally, you should review issues/PRs that have been closed since the last release. If any of them include major restructuring or new functionality you should consider requiring that they are tested before a release can happen. Drawing the line between required testing and simply labeling a feature as experimental is a judgement call. Changes to how we measure throughput or latency, especially by default, should certainly require testing. An additional export format for measurements has relatively little risk for downstream users if it is labeled experimental.
 
