@@ -26,7 +26,7 @@ This document has several assumptions built into it. We'll attempt to cover them
 * Your release version was determined prior to this process inline with [our versioning policy](https://github.com/brianfrankcooper/YCSB/wiki/Version-Numbers-and-Compatibility)
 * Your local development environment is correct
   * We presume Linux for release builds
-  * We require JDK 7 for release builds
+  * We require JDK 8 for release builds
   * We require Maven 3.2+ for release builds
 
 # Set Release Gates
@@ -446,17 +446,17 @@ You should ensure you can properly build the convenience artifacts before taggin
 
 ## Build Convenience Artifacts
 
-First, make sure you have the local tools we'll use. Your maven will need to be 3.2+ and you JVM must be Java 7.
+First, make sure you have the local tools we'll use. Your maven will need to be 3.2+ and you JVM must be Java 8.
 
-Use the `mvn --version` command to check your build tool versions. In the example below, we can see the maven version is *3.2.3* and Java is *Oracle's JDK 1.7.0_51*.
+Use the `mvn --version` command to check your build tool versions. In the example below, we can see the maven version is *3.5.2* and Java is *Oracle's JDK 1.8.0_161*.
 ```bash
 $ mvn -version
-Apache Maven 3.2.3 (33f8c3e1027c3ddde99d3cdebad2656a31e8fdf4; 2014-08-11T15:58:10-05:00)
-Maven home: /usr/local/Cellar/maven/3.2.3/libexec
-Java version: 1.7.0_51, vendor: Oracle Corporation
-Java home: /Library/Java/JavaVirtualMachines/jdk1.7.0_51.jdk/Contents/Home/jre
+Apache Maven 3.5.2 (138edd61fd100ec658bfa2d307c43b76940a5d7d; 2017-10-18T02:58:13-05:00)
+Maven home: /usr/local/Cellar/maven/3.5.2/libexec
+Java version: 1.8.0_161, vendor: Oracle Corporation
+Java home: /Library/Java/JavaVirtualMachines/jdk1.8.0_161.jdk/Contents/Home/jre
 Default locale: en_US, platform encoding: UTF-8
-OS name: "mac os x", version: "10.8.5", arch: "x86_64", family: "mac"
+OS name: "mac os x", version: "10.13.6", arch: "x86_64", family: "mac"
 
 ```
 
@@ -480,7 +480,7 @@ Hash: MD5, SHA1, RIPEMD160, SHA256, SHA384, SHA512, SHA224
 Compression: Uncompressed, ZIP, ZLIB, BZIP2
 ```
 
-First, build the project using the Java 7 sdk you verified above.
+First, build the project using the Java 8 sdk you verified above.
 
 ```bash
 $ mvn clean package
