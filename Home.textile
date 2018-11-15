@@ -23,7 +23,7 @@ Welcome Michi Mutsuzaki (<A HREF="https://github.com/m1ch1">m1ch1</A>) as a new 
 <H2>Overview</H2>
 
 There are many new serving databases available, including:
- * <A HREF="http://hadoop.apache.org/hbase/">HBase</A>
+ * <A HREF="http://hbase.apache.org/">HBase</A>
  * <A HREF="http://hypertable.org/">Hypertable</A>
  * <A HREF="http://incubator.apache.org/cassandra/">Cassandra</A>
  * <A HREF="http://couchbase.com/">Couchbase</A>
