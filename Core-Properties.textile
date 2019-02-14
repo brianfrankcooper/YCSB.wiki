@@ -12,24 +12,37 @@
 <H2>Core workload package properties</h2>
 <p>The property files used with the core workload generator can specify values for the following properties:</p>
 <UL>
-<LI><b>fieldcount</b>: the number of fields in a record (default: 10)
-<LI><b>fieldlength</b>: the size of each field (default: 100)
-<LI><b>readallfields</b>: should reads read all fields (true) or just one (false) (default: true)
-<LI><b>readproportion</b>: what proportion of operations should be reads (default: 0.95)
-<LI><b>updateproportion</b>: what proportion of operations should be updates (default: 0.05)
-<LI><b>insertproportion</b>: what proportion of operations should be inserts (default: 0)
-<LI><b>scanproportion</b>: what proportion of operations should be scans (default: 0)
-<LI><b>readmodifywriteproportion</b>: what proportion of operations should be read a record, modify it, write it back (default: 0)
-<LI><b>requestdistribution</b>: what distribution should be used to select the records to operate on - uniform, zipfian or latest (default: uniform)
-<LI><b>maxscanlength</b>: for scans, what is the maximum number of records to scan (default: 1000)
-<LI><b>scanlengthdistribution</b>: for scans, what distribution should be used to choose the number of records to scan, for each scan, between 1 and maxscanlength (default: uniform)
-<LI><b>insertorder</b>: should records be inserted in order by key ("ordered"), or in hashed order ("hashed") (default: hashed)
-<LI><b>operationcount</b>: number of operations to perform. If set to zero then YCSB will run until maxexecutiontime is reached (which by default is indefinitely). Note that if your workload or command line parameters do not specify an operation count it will defualt to zero.
-<LI><b>maxexecutiontime</b>: maximum execution time in seconds. The benchmark runs until either the operation count has exhausted or the maximum specified time has elapsed, whichever is earlier. If unspecified the defualt is to run indefinitely.
-<LI><b>table</b>: the name of the table (default: usertable)
-<LI><b>recordcount</b>: number of records to load into the database initially (default: 0)</LI>
-<LI><b>core_workload_insertion_retry_limit</b>: number of attempts for any failed insert operation (default: 0)</LI>
-<LI><b>core_workload_insertion_retry_interval</b>: interval between retries, in seconds (default: 3)</LI>
+ <LI><b>fieldcount</b>: the number of fields in a record (default: 10)
+ <LI><b>fieldlength</b>: the size of each field (default: 100)
+ <LI><b>minfieldlength</b>: the minimum size of each field (default: 1)
+ <LI><b>readallfields</b>: should reads read all fields (true) or just one (false) (default: true)
+ <LI><b>writeallfields</b>: should updates and read/modify/writes update all fields (true) or just
+ one (false) (default: false)
+ <LI><b>readproportion</b>: what proportion of operations should be reads (default: 0.95)
+ <LI><b>updateproportion</b>: what proportion of operations should be updates (default: 0.05)
+ <LI><b>insertproportion</b>: what proportion of operations should be inserts (default: 0)
+ <LI><b>scanproportion</b>: what proportion of operations should be scans (default: 0)
+ <LI><b>readmodifywriteproportion</b>: what proportion of operations should be read a record,
+ modify it, write it back (default: 0)
+ <LI><b>requestdistribution</b>: what distribution should be used to select the records to operate
+ on - uniform, zipfian, hotspot, sequential, exponential or latest (default: uniform)
+ <LI><b>minscanlength</b>: for scans, what is the minimum number of records to scan (default: 1)
+ <LI><b>maxscanlength</b>: for scans, what is the maximum number of records to scan (default: 1000)
+ <LI><b>scanlengthdistribution</b>: for scans, what distribution should be used to choose the
+ number of records to scan, for each scan, between 1 and maxscanlength (default: uniform)
+ <LI><b>insertstart</b>: for parallel loads and runs, defines the starting record for this
+ YCSB instance (default: 0)
+ <LI><b>insertcount</b>: for parallel loads and runs, defines the number of records for this
+ YCSB instance (default: recordcount)
+ <LI><b>zeropadding</b>: for generating a record sequence compatible with string sort order by
+ 0 padding the record number. Controls the number of 0s to use for padding. (default: 1)
+ For example for row 5, with zeropadding=1 you get 'user5' key and with zeropading=8 you get
+ 'user00000005' key. In order to see its impact, zeropadding needs to be bigger than number of
+ digits in the record number.
+ <LI><b>insertorder</b>: should records be inserted in order by key ("ordered"), or in hashed
+ order ("hashed") (default: hashed)
+ <LI><b>fieldnameprefix</b>: what should be a prefix for field names, the shorter may decrease the
+ required storage size (default: "field")
 </UL>
 
 <H2>Measurement properties</H2>
