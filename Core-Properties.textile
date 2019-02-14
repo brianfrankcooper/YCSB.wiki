@@ -16,33 +16,22 @@
  <LI><b>fieldlength</b>: the size of each field (default: 100)
  <LI><b>minfieldlength</b>: the minimum size of each field (default: 1)
  <LI><b>readallfields</b>: should reads read all fields (true) or just one (false) (default: true)
- <LI><b>writeallfields</b>: should updates and read/modify/writes update all fields (true) or just
- one (false) (default: false)
+ <LI><b>writeallfields</b>: should updates and read/modify/writes update all fields (true) or just one (false) (default: false)
  <LI><b>readproportion</b>: what proportion of operations should be reads (default: 0.95)
  <LI><b>updateproportion</b>: what proportion of operations should be updates (default: 0.05)
  <LI><b>insertproportion</b>: what proportion of operations should be inserts (default: 0)
  <LI><b>scanproportion</b>: what proportion of operations should be scans (default: 0)
- <LI><b>readmodifywriteproportion</b>: what proportion of operations should be read a record,
- modify it, write it back (default: 0)
- <LI><b>requestdistribution</b>: what distribution should be used to select the records to operate
- on - uniform, zipfian, hotspot, sequential, exponential or latest (default: uniform)
+ <LI><b>readmodifywriteproportion</b>: what proportion of operations should be read a record, modify it, write it back (default: 0)
+ <LI><b>requestdistribution</b>: what distribution should be used to select the records to operate on - uniform, zipfian, hotspot, sequential, exponential or latest (default: uniform)
  <LI><b>minscanlength</b>: for scans, what is the minimum number of records to scan (default: 1)
  <LI><b>maxscanlength</b>: for scans, what is the maximum number of records to scan (default: 1000)
- <LI><b>scanlengthdistribution</b>: for scans, what distribution should be used to choose the
- number of records to scan, for each scan, between 1 and maxscanlength (default: uniform)
- <LI><b>insertstart</b>: for parallel loads and runs, defines the starting record for this
- YCSB instance (default: 0)
- <LI><b>insertcount</b>: for parallel loads and runs, defines the number of records for this
- YCSB instance (default: recordcount)
- <LI><b>zeropadding</b>: for generating a record sequence compatible with string sort order by
- 0 padding the record number. Controls the number of 0s to use for padding. (default: 1)
- For example for row 5, with zeropadding=1 you get 'user5' key and with zeropading=8 you get
- 'user00000005' key. In order to see its impact, zeropadding needs to be bigger than number of
- digits in the record number.
- <LI><b>insertorder</b>: should records be inserted in order by key ("ordered"), or in hashed
- order ("hashed") (default: hashed)
- <LI><b>fieldnameprefix</b>: what should be a prefix for field names, the shorter may decrease the
- required storage size (default: "field")
+ <LI><b>scanlengthdistribution</b>: for scans, what distribution should be used to choose the number of records to scan, for each scan, between 1 and maxscanlength (default: uniform)
+ <LI><b>insertstart</b>: for parallel loads and runs, defines the starting record for this YCSB instance (default: 0)
+ <LI><b>insertcount</b>: for parallel loads and runs, defines the number of records for this YCSB instance (default: recordcount)
+ <LI><b>zeropadding</b>: for generating a record sequence compatible with string sort order by 0 padding the record number. Controls the number of 0s to use for padding. (default: 1)
+For example for row 5, with zeropadding=1 you get 'user5' key and with zeropading=8 you get 'user00000005' key. In order to see its impact, zeropadding needs to be bigger than number of digits in the record number.
+ <LI><b>insertorder</b>: should records be inserted in order by key ("ordered"), or in hashed order ("hashed") (default: hashed)
+ <LI><b>fieldnameprefix</b>: what should be a prefix for field names, the shorter may decrease the required storage size (default: "field")
 </UL>
 
 <H2>Measurement properties</H2>
