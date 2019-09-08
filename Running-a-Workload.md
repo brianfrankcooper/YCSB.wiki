@@ -130,6 +130,8 @@ Once the data is loaded, you can execute the workload. This is done by telling t
 
 The main difference in this invocation is that we used the `run` parameter to tell the Client to use the **_transaction_** section instead of the **_loading_** section. If you used BasicDB, and examine the resulting transactions.dat file, you will see a combination of read and update requests, as well as statistics about the execution.
 
+If you passed in a non-default `recordcount` for the load phase, then it's important you pass the same parameter into subsequent run phases. The workload will use the total dataset size when calculating the set of possible keys to use for read, scan, and update operations. 
+
 Typically you will want to use the `-threads` and `-target` parameters to control the amount of offered load. For example, we might want 10 threads attempting a total of 100 operations per second (e.g. 10 operations/sec per thread.) As long as the average latency of operations is not above 100 ms, each thread will be able to carry out its intended 10 operations per second. In general, you need enough threads so that no thread is attempting more operations per second than is possible, otherwise your achieved throughput will be less than the specified target throughput. For this example, we can execute:
 
     $ ./bin/ycsb run basic -P workloads/workloada -P large.dat -s -threads 10 -target 100 > transactions.dat
