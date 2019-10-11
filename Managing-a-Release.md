@@ -693,4 +693,6 @@ Below are prior release issues, so you can get a better idea of timing and the k
 * Version 0.13.0 (non-production) - RM Chris Larsen, then Sean Busbey - [#981](https://github.com/brianfrankcooper/YCSB/issues/981)
 * Version 0.14.0 - RM Sean Busbey - [#1117](https://github.com/brianfrankcooper/YCSB/issues/1117)
 * Version 0.15.0 - RM Sean Busbey - [#1204](https://github.com/brianfrankcooper/YCSB/issues/1204)
+* Version 0.16.0 (non-production) - RM Sean Busbey - [#1265](https://github.com/brianfrankcooper/YCSB/issues/1265)
+* Version 0.17.0 - RM Sean Busbey - [#1355](https://github.com/brianfrankcooper/YCSB/issues/1355)
 
