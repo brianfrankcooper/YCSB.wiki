@@ -2,6 +2,8 @@
 <p>All workload files can specify the following properties:</p>
 <UL>
 <LI><b>workload</b>: workload class to use (e.g. com.yahoo.ycsb.workloads.CoreWorkload)</LI>
+<LI><b>recordcount</b>: the number of records in the dataset at the start of the workload. used when loading for all workloads. (default: 1000)
+<LI><b>operationcount</b>: the number of operations to perform in the workload (default: 1000)
 <LI><b>db</b>: database class to use. Alternatively this may be specified on the command line. (default: com.yahoo.ycsb.BasicDB)</LI>
 <LI><b>exporter</b>: measurements exporter class to use (default: com.yahoo.ycsb.measurements.exporter.TextMeasurementsExporter)</LI>
 <LI><b>exportfile</b>: path to a file where output should be written instead of to stdout (default: undefined/write to stdout)</LI>
@@ -12,7 +14,6 @@
 <H2>Core workload package properties</h2>
 <p>The property files used with the core workload generator can specify values for the following properties:</p>
 <UL>
- <LI><b>recordcount</b>: the number of records in the dataset at the start of the workload (default: 1000)
  <LI><b>fieldcount</b>: the number of fields in a record (default: 10)
  <LI><b>fieldlength</b>: the size of each field (default: 100)
  <LI><b>minfieldlength</b>: the minimum size of each field (default: 1)
