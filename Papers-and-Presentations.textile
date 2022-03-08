@@ -1,3 +1,1 @@
- * Brian F. Cooper, Adam Silberstein, Erwin Tam, Raghu Ramakrishnan and Russell Sears. <A HREF="http://www.brianfrankcooper.net/home/publications/ycsb.pdf">Benchmarking Cloud Serving Systems with YCSB.</A> ACM Symposium on Cloud Computing (SoCC), Indianapolis, IN, USA, 2010. (<A HREF="http://www.brianfrankcooper.net/home/publications/ycsb-socc-talk.ppt">talk slides</A>)
-
- * <A HREF="http://www.brianfrankcooper.net/home/publications/ycsb-v4.pdf">Summary slides</A>
+ * Brian F. Cooper, Adam Silberstein, Erwin Tam, Raghu Ramakrishnan and Russell Sears. <A HREF="https://web.archive.org/web/20170809211159id_/http://www.cs.toronto.edu/~delara/courses/csc2231/papers/cooper.pdf">Benchmarking Cloud Serving Systems with YCSB.</A> ACM Symposium on Cloud Computing (SoCC), Indianapolis, IN, USA, 2010. (<a href="https://dl.acm.org/doi/abs/10.1145/1807128.1807152">ACM DL</a>)
